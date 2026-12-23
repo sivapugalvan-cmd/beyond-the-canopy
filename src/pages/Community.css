@@ -1,0 +1,160 @@
+
+.community-page {
+  padding: 28px;
+  color: #e8f0e9;
+}
+
+.community-stats {
+  display: flex;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.community-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #17251c;
+  border: 1px solid #2b4031;
+  border-radius: 12px;
+  padding: 18px 22px;
+  min-width: 210px;
+}
+
+.community-stat-card > span {
+  font-size: 28px;
+}
+
+.community-stat-card strong,
+.community-stat-card small {
+  display: block;
+}
+
+.community-stat-card strong {
+  font-size: 22px;
+}
+
+.community-stat-card small {
+  color: #9aaa9d;
+  margin-top: 5px;
+}
+
+.community-section {
+  margin-top: 28px;
+}
+
+.community-section > h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.member-list {
+  display: grid;
+  gap: 12px;
+}
+
+.member-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #17251c;
+  border: 1px solid #2b4031;
+  border-radius: 11px;
+  padding: 16px;
+}
+
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #243b2c;
+  border-radius: 50%;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.member-details {
+  flex: 1;
+}
+
+.member-details h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.member-details p,
+.member-details small {
+  color: #9aaa9d;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.member-status {
+  font-size: 11px;
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+
+.member-status.online {
+  color: #a9d6ae;
+  background: #203c29;
+}
+
+.member-status.offline {
+  color: #b4b4b4;
+  background: #303630;
+}
+
+.community-camera-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.community-camera-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #17251c;
+  border: 1px solid #2b4031;
+  border-radius: 11px;
+  padding: 17px;
+}
+
+.community-camera-card > span {
+  font-size: 28px;
+}
+
+.community-camera-card h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.community-camera-card p,
+.community-camera-card small {
+  color: #9aaa9d;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.community-page .demo-note {
+  color: #9aaa9d;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+@media (max-width: 700px) {
+  .community-page {
+    padding: 16px;
+  }
+
+  .community-stats {
+    flex-wrap: wrap;
+  }
+
+  .community-camera-grid {
+    grid-template-columns: 1fr;
+  }
+}

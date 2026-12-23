@@ -1,0 +1,117 @@
+
+.settings-page {
+  padding: 28px;
+  color: #e8f0e9;
+}
+
+.settings-section {
+  background: #17251c;
+  border: 1px solid #2b4031;
+  border-radius: 12px;
+  padding: 22px;
+  margin-top: 22px;
+  max-width: 850px;
+}
+
+.settings-section h3 {
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.settings-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #b9c8bb;
+  font-size: 13px;
+}
+
+.settings-form input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #344b39;
+  background: #101b14;
+  color: #e8f0e9;
+  outline: none;
+}
+
+.settings-form input:focus {
+  border-color: #8dbd91;
+}
+
+.save-settings-button {
+  width: fit-content;
+  padding: 11px 20px;
+  background: #315d3c;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.save-settings-button:hover {
+  background: #41784e;
+}
+
+.setting-toggle,
+.security-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #304235;
+}
+
+.setting-toggle strong,
+.security-option strong {
+  font-size: 14px;
+}
+
+.setting-toggle p,
+.security-option p {
+  color: #9aaa9d;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.setting-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: #80b989;
+  cursor: pointer;
+}
+
+.security-option span {
+  color: #d6b878;
+  background: #393322;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.settings-page .demo-note {
+  color: #9aaa9d;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 16px;
+  }
+
+  .settings-section {
+    padding: 16px;
+  }
+}
