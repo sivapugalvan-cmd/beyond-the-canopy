@@ -1,0 +1,103 @@
+
+.live-cameras-page {
+  padding: 28px;
+  color: #e8f0e9;
+}
+
+.camera-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.camera-card {
+  background: #17251c;
+  border: 1px solid #2b4031;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.camera-video {
+  height: 230px;
+  background: #0c1510;
+}
+
+.camera-video iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.camera-placeholder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #a9b9ac;
+}
+
+.camera-placeholder span {
+  font-size: 38px;
+}
+
+.camera-placeholder strong {
+  color: #e8f0e9;
+  font-size: 15px;
+}
+
+.camera-placeholder small {
+  font-size: 12px;
+}
+
+.camera-details {
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.camera-details h3 {
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.camera-details p {
+  color: #9aaa9d;
+  font-size: 12px;
+}
+
+.camera-status {
+  color: #a9d6ae;
+  background: #243b2c;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.live-cameras-page .demo-note {
+  color: #9aaa9d;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+  .camera-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .live-cameras-page {
+    padding: 16px;
+  }
+
+  .camera-details {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
